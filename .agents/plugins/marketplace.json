@@ -5,6 +5,18 @@
   },
   "plugins": [
     {
+      "name": "agent-guard-ops",
+      "source": {
+        "source": "local",
+        "path": "./agent-guard-ops"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "operations"
+    },
+    {
       "name": "atlassian-ops",
       "source": {
         "source": "local",
@@ -459,6 +471,18 @@
         "authentication": "ON_INSTALL"
       },
       "category": "stack"
+    },
+    {
+      "name": "superpowers-ops",
+      "source": {
+        "source": "local",
+        "path": "./superpowers-ops"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "development"
     },
     {
       "name": "taiga-ops",

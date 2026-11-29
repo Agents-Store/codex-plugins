@@ -1,0 +1,25 @@
+# agent-guard-ops (Codex plugin)
+
+Safety guards for Claude Code, three PreToolUse hooks that ask before the riskiest operations and stay silent on everyday work: irreversible deletion, takeover of the host or of the guards themselves, and secrets leaving the machine. One hook for Bash, one for MCP tools, one for the file tools. Never blocks, only asks. The host's own production paths, trusted domains and API hosts are set once in the plugin options, nothing is built into the code.
+
+## Install
+
+```bash
+codex plugin marketplace add agents-store/agent-guard-ops-codex
+```
+
+Or for local development:
+
+```bash
+codex plugin marketplace add .
+```
+
+## Components
+
+- 1 skill(s) under `skills/`
+- No MCP server
+- Hooks in `hooks/hooks.json` — run `/hooks` after install to trust them
+
+## Source
+
+Canonical: https://github.com/agents-store/claude-public-plugins/tree/main/plugins/agent-guard-ops
