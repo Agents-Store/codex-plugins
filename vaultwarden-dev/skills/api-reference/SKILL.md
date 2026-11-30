@@ -5,7 +5,7 @@ description: Manual reference (invoke /vaultwarden-dev:api-reference) for "Vault
 
 # Vaultwarden API Reference
 
-Verified against Vaultwarden 1.37.4 (2026-10-05) source on `main`. Vaultwarden publishes **no OpenAPI spec**; the route macros in `src/api/` and the wiki (https://github.com/dani-garcia/vaultwarden/wiki) are the documentation. Bitwarden's own API docs describe a superset — only what is listed here exists on Vaultwarden.
+Verified against Vaultwarden 1.37.5 (2026-11-01) source. Vaultwarden publishes **no OpenAPI spec**; the route macros in `src/api/` and the wiki (https://github.com/dani-garcia/vaultwarden/wiki) are the documentation. Bitwarden's own API docs describe a superset — only what is listed here exists on Vaultwarden.
 
 ## Mounts
 
