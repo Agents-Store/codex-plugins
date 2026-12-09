@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "postiz": {
+      "type": "http",
+      "url": "${POSTIZ_URL}/api/mcp",
+      "bearer_token_env_var": "POSTIZ_API_KEY"
+    }
+  }
+}
