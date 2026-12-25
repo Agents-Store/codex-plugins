@@ -473,6 +473,18 @@
       "category": "stack"
     },
     {
+      "name": "stack-deep-qa",
+      "source": {
+        "source": "local",
+        "path": "./stack-deep-qa"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "stack"
+    },
+    {
       "name": "stack-directus-nextjs",
       "source": {
         "source": "local",

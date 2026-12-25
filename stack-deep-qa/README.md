@@ -1,0 +1,32 @@
+# stack-deep-qa (Codex plugin)
+
+Deep autonomous QA and security testing of an application: web, Android, APIs and security, iOS (simulator when a Mac is available, static otherwise), MCP servers, command-line and terminal programs, and Telegram bots (their offline layers, with Mini Apps). Derives user flows from the code and the live interface, runs them as a user would, tests security inside a human-written scope, and leaves plain regression tests behind. Heavy work runs in a remote session on a leased Docker host. Open-source engines; every action above observing is checked, rate-limited and logged by a stdlib guard.
+
+## Install
+
+```bash
+codex plugin marketplace add agents-store/stack-deep-qa-codex
+```
+
+Or for local development:
+
+```bash
+codex plugin marketplace add .
+```
+
+## Components
+
+- 10 skill(s) under `skills/`
+- 3 subagent definition(s) under `agents/` — **not installed automatically by Codex**. Copy manually:
+
+```bash
+cp agents/*.toml ~/.codex/agents/        # personal
+cp agents/*.toml <repo>/.codex/agents/    # project-local
+```
+
+- No MCP server
+- Hooks in `hooks/hooks.json` — run `/hooks` after install to trust them
+
+## Source
+
+Canonical: https://github.com/agents-store/claude-public-plugins/tree/main/plugins/stack-deep-qa
