@@ -26,7 +26,7 @@
       "args": [
         "run",
         "--spec",
-        "google-ads-mcp==0.0.6",
+        "google-ads-mcp==0.0.7",
         "google-ads-mcp"
       ],
       "env_vars": [

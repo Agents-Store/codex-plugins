@@ -73,7 +73,7 @@ args = ["-y","dataforseo-mcp-server@3"]
 
 [mcp_servers.google-ads]
 command = "pipx"
-args = ["run","--spec","google-ads-mcp==0.0.6","google-ads-mcp"]
+args = ["run","--spec","google-ads-mcp==0.0.7","google-ads-mcp"]
 
 [mcp_servers.google-ads.env]
 "GOOGLE_CLOUD_PROJECT" = "${GOOGLE_CLOUD_PROJECT}"
